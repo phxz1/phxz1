@@ -131,13 +131,8 @@ Durante o desenvolvimento, participei de diferentes etapas da construção do po
 
 ---
 
-## 📫 Contato
 
-- 📍 Capivari — SP, Brasil.
-- 💻 GitHub: https://github.com/SEU_USUARIO
-- 💼 LinkedIn: ADICIONE_SEU_LINKEDIN
 
----
 
 <div align="center">
 
