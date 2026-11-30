@@ -138,7 +138,7 @@ Durante o desenvolvimento, participei de diferentes etapas da construção do po
 
 Confira minha trajetória acadêmica, experiências profissionais e conhecimentos.
 
-<a href="./curriculo-pedro.pdf" download>
+<a href=".\Downloads\Nova pasta\Curriculo
   <img src="https://img.shields.io/badge/BAIXAR%20CURRÍCULO-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Baixar currículo"/>
 </a>
 
